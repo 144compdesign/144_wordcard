@@ -32,10 +32,12 @@ function WordDetailPage({ word, onBack }) {
           <h2>{word.term}</h2>
         </section>
 
-        <section className="detail-block">
-          <p className="detail-label">意味</p>
-          <p className="detail-short-meaning">{word.shortMeaning}</p>
-        </section>
+        {word.shortMeaning && (
+          <section className="detail-block">
+            <p className="detail-label">意味</p>
+            <p className="detail-short-meaning">{word.shortMeaning}</p>
+          </section>
+        )}
 
         <section className="detail-block">
           <p className="detail-label">説明</p>

@@ -33,7 +33,7 @@ function StudyPage({ mode, filter, onBack }) {
     useWordDeck(targetWords);
 
   const pageTitle = isReview ? "単語を見返す" : filter?.title || "全て";
-  const pageLabel = isReview ? "Saved words" : filter?.description || "200問すべて";
+  const pageLabel = isReview ? "Saved words" : filter?.description || `${words.length}問すべて`;
 
   function handleFlagAndNext() {
     if (currentWord) {
