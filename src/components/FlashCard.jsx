@@ -61,6 +61,7 @@ function FlashCard({
         return;
       }
 
+      resetDrag();
       return;
     }
 
